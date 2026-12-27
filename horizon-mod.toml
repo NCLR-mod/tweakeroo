@@ -1,0 +1,13 @@
+id = "tweakeroo"
+name = "Tweakeroo (Rust port)"
+version = "2.2.1"
+description = "Tweakeroo (Rust port) 2.2.1：补齐相机遮罩/渲染过滤/客户端 tick/聊天背景/玩家列表/创造栏/超平坦预设；MiniHUD 使用 NCLR 2.2.0 种子、出生区块与结构边界接口。"
+authors = ["ranrui151"]
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+wasm_memory_mib = 128
+
+[wasm]
+sha512 = "34ee894f217c9808e07c269528c74e11f08ed7e30fe23e9ac66985bea94f76f0102adf0a710dec18c55c2d5ded7863549c8fdf7dc4db6dafe266ddbac580890f"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
