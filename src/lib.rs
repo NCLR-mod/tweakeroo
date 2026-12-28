@@ -16,7 +16,7 @@ use std::sync::{Mutex, MutexGuard};
 
 use mod_api::{
     BlockEntityRenderFilterEvent, BlockEntityRenderPart, BlockPart, BlockRenderVisibilityEvent,
-    BlockRim, BlockScreenEffect, BlockUpdateFlags, BuildCreativeModeTabContentsEvent,
+    BlockRim, BlockScreenEffect, BlockUpdateFlags, RemoveCreativeModeTabContentsEvent,
     CameraDetachedEvent, CameraOverlayFilterEvent, CameraOverlayKind, CameraPoseEvent,
     ChatBackgroundColorEvent, ChatHistoryPersistenceEvent, ChunkRenderFilterEvent,
     ClientAttackTargetEvent, ClientBlockEntityTickFilterEvent, ClientEntityTickFilterEvent,
@@ -7603,10 +7603,10 @@ impl Hooks for Tweakeroo {
     }
 
     /// 禁用创造物品栏/搜索中的虫蚀方块。
-    fn build_creative_mode_tab_contents(
+    fn remove_creative_mode_tab_contents(
         &self,
         host: &mut dyn ClientHost,
-        event: &mut BuildCreativeModeTabContentsEvent<'_>,
+        event: &mut RemoveCreativeModeTabContentsEvent<'_>,
     ) {
         if !lock(&UI).feat[NO_INFESTED_TAB] {
             return;
